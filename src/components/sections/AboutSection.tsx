@@ -47,7 +47,7 @@ export function AboutSection() {
 
                     <FadeUp delay={0.15}>
                         <p className="text-muted-foreground text-lg leading-[1.8] font-medium">
-                            Crazy Coffee isn&apos;t just another cafe — it&apos;s where Hanumangarh comes alive.
+                            Crazy Coffee isn&apos;t just another cafe — it&apos;s where the city comes alive.
                             Whether you&apos;re craving a bold espresso after a long day, sharing a shake with friends,
                             or just finding your quiet corner.
                         </p>

@@ -19,8 +19,8 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Crazy Coffee | Hanumangarh's Premium Coffee Shop",
-  description: "Experience the finest coffee and snacks at Crazy Coffee, Hanumangarh. Modern ambience, delicious menu, and great vibes.",
+  title: "Crazy Coffee | The City's Premium Coffee Shop",
+  description: "Experience the finest coffee and snacks at Crazy Coffee. Modern ambience, delicious menu, and great vibes.",
 };
 
 export default function RootLayout({

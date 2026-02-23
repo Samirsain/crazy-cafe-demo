@@ -88,7 +88,7 @@ export const REVIEWS_DATA = [
     {
         id: 1,
         name: "Rahul Sharma",
-        text: "Best cafe experience in Hanumangarh, hands down. The coffee quality is unmatched and the ambience is just perfect for a chill evening out.",
+        text: "Best cafe experience in the city, hands down. The coffee quality is unmatched and the ambience is just perfect for a chill evening out.",
         rating: 5,
         role: "Local Guide",
     },
@@ -109,7 +109,7 @@ export const REVIEWS_DATA = [
     {
         id: 4,
         name: "Sneha Kapoor",
-        text: "Came here with friends and didn't want to leave. The Oreo shake is pure heaven and the vibe is so trendy. Feels like a big-city cafe in Hanumangarh!",
+        text: "Came here with friends and didn't want to leave. The Oreo shake is pure heaven and the vibe is so trendy. Feels like a premium true big-city cafe!",
         rating: 5,
         role: "Student",
     },

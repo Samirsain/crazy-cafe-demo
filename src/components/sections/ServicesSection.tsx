@@ -59,11 +59,11 @@ export function ServicesSection() {
                             </ul>
 
                             <div className="pt-6 pb-2">
-                                <Link href="https://wa.me/911552462419" target="_blank" rel="noopener noreferrer">
+                                <Link href="#" target="_blank" rel="noopener noreferrer">
                                     <div className="bg-black/40 hover:bg-primary transition-colors border border-primary/50 rounded-2xl p-4 flex items-center justify-between cursor-pointer group">
                                         <div>
                                             <p className="text-xs text-white/60 font-bold uppercase tracking-widest mb-1">Free Delivery</p>
-                                            <p className="text-xl font-bold text-white group-hover:text-black transition-colors">01552 462419</p>
+                                            <p className="text-xl font-bold text-white group-hover:text-black transition-colors">+1 234 567 8900</p>
                                         </div>
                                         <div className="bg-primary group-hover:bg-white p-3 rounded-full text-white group-hover:text-primary transition-colors shadow-lg">
                                             <Phone className="w-5 h-5" />

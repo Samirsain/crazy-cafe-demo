@@ -24,7 +24,7 @@ export default function Home() {
       {/* WhatsApp FAB */}
       <div className="fixed bottom-8 right-8 z-[100]">
         <a
-          href="https://wa.me/911552462419"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
           className="bg-[#25D366] text-white p-4 rounded-full shadow-2xl shadow-[#25D366]/30 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer block group relative"

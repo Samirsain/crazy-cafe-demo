@@ -42,8 +42,8 @@ export function MenuSection() {
                                 key={category}
                                 onClick={() => setActiveCategory(category)}
                                 className={`w-full text-left flex items-center justify-between px-6 py-4 rounded-2xl font-bold transition-all duration-300 border shadow-sm ${activeCategory === category
-                                        ? "bg-secondary text-white border-secondary scale-[1.02]"
-                                        : "bg-white text-foreground border-border hover:border-primary/50 hover:shadow-md"
+                                    ? "bg-secondary text-white border-secondary scale-[1.02]"
+                                    : "bg-white text-foreground border-border hover:border-primary/50 hover:shadow-md"
                                     }`}
                             >
                                 <span className="flex items-center gap-3">

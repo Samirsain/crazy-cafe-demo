@@ -29,8 +29,8 @@ export function ContactSection() {
                                     <MapPin className="w-6 h-6 text-primary" />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold text-foreground text-sm">Off Rd, opposite Agarwal Dharamshala</h4>
-                                    <p className="text-sm text-muted-foreground">Hanumangarh, Rajasthan 335512</p>
+                                    <h4 className="font-bold text-foreground text-sm">123 Demo Street, Suite 400</h4>
+                                    <p className="text-sm text-muted-foreground">New York, NY 10001</p>
                                 </div>
                             </div>
                         </FadeUp>
@@ -40,7 +40,7 @@ export function ContactSection() {
                                 <div className="bg-primary/20 w-14 h-14 rounded-2xl flex items-center justify-center shrink-0">
                                     <Phone className="w-6 h-6 text-primary" />
                                 </div>
-                                <h4 className="font-bold text-foreground text-sm">01552 462 419</h4>
+                                <h4 className="font-bold text-foreground text-sm">+1 234 567 8900</h4>
                             </div>
                         </FadeUp>
 
@@ -73,20 +73,6 @@ export function ContactSection() {
                     </FadeUp>
                 </div>
             </div>
-
-            {/* Map Block exactly above footer */}
-            <FadeUp delay={0.4} className="relative z-10 opacity-70 mb-[-100px] pointer-events-none px-6">
-                <div className="max-w-6xl mx-auto h-[250px] rounded-[2rem] overflow-hidden border">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3488.756262973163!2d74.32185567540989!3d29.588667975143323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39172421b8b8b8b8%3A0x6b8b8b8b8b8b8b8b!2sHanumangarh%2C%20Rajasthan%20335512%2C%20India!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                        width="100%"
-                        height="100%"
-                        style={{ border: 0 }}
-                        allowFullScreen
-                        loading="lazy"
-                    />
-                </div>
-            </FadeUp>
 
             {/* Torn Paper Bottom Edge heading into Footer */}
             <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-30 transform translate-y-[1px]">

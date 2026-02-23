@@ -39,20 +39,9 @@ export function Navbar() {
         >
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
                 <Link href="/" className="flex items-center gap-3 group cursor-pointer">
-                    <div className="relative">
-                        <div className="bg-gradient-to-br from-primary to-accent p-2.5 rounded-2xl group-hover:rotate-12 transition-transform duration-500 shadow-lg shadow-primary/20">
-                            <Coffee className="w-5 h-5 text-white" />
-                        </div>
-                        <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent rounded-2xl blur-lg opacity-40 group-hover:opacity-60 transition-opacity" />
-                    </div>
-                    <div className="flex flex-col">
-                        <span className="font-playfair text-xl font-bold tracking-tight text-foreground leading-none">
-                            Crazy Coffee
-                        </span>
-                        <span className="text-[10px] text-muted-foreground uppercase tracking-[0.3em] font-medium">
-                            Hanumangarh
-                        </span>
-                    </div>
+                    <span className="font-script text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent relative z-10 py-1 pr-2">
+                        Crazy Coffee
+                    </span>
                 </Link>
 
                 {/* Desktop Nav */}
@@ -70,9 +59,9 @@ export function Navbar() {
                 </nav>
 
                 <div className="hidden lg:flex items-center gap-3">
-                    <Link href="tel:01552462419" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
+                    <Link href="tel:+12345678900" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                         <Phone className="w-4 h-4" />
-                        <span className="font-medium">01552 462 419</span>
+                        <span className="font-medium">+1 234 567 8900</span>
                     </Link>
                     <Link href="#menu">
                         <Button className="rounded-full px-8 h-11 font-bold text-sm shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:scale-105 transition-all duration-300 cursor-pointer bg-gradient-to-r from-primary to-accent border-0">

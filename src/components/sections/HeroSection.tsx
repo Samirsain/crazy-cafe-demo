@@ -20,7 +20,7 @@ export function HeroSection() {
                 <div className="space-y-12 z-10">
                     <FadeUp>
                         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] text-white">
-                            <span className="font-playfair font-black tracking-wide">Hanumangarh&apos;s</span>
+                            <span className="font-playfair font-black tracking-wide">The City&apos;s</span>
                             <br />
                             <span className="font-script text-[1.4em] font-light text-white drop-shadow-[0_2px_10px_rgba(245,158,11,0.3)]">Crazy Coffee</span>
                             <br />
@@ -39,7 +39,7 @@ export function HeroSection() {
                         <Link href="#contact">
                             <Button size="lg" className="rounded-full px-8 h-12 text-sm font-bold bg-white text-secondary hover:bg-white/90 hover:scale-105 transition-all duration-300">
                                 <Phone className="mr-2 w-4 h-4" />
-                                01552 462 419
+                                +1 234 567 8900
                             </Button>
                         </Link>
                         <Link href="#menu">
